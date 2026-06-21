@@ -1,0 +1,26 @@
+{
+  "name": "content_ingester",
+  "description": "热点嗅探与去重工具集，支持 NewsNow 爬取与飞书选题库自动立项",
+  "tools": [
+    {
+      "name": "fetch_hotspots",
+      "description": "一键抓取并合并 NewsNow 社交大盘与 RedFox 垂直赛道热点，执行相似度排重并同步飞书或生成本地日报 md",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": ["daily", "weekly", "xhs"],
+            "default": "daily",
+            "description": "热点监测模式：daily (NewsNow 每日大盘大趋势，免费)，weekly (WeChat 公众号爆款周榜，推荐周六运行)，xhs (Xiaohongshu 垂直搜索，按需调用)"
+          },
+          "xhs_keywords": {
+            "type": "string",
+            "default": "AI,Obsidian,副业",
+            "description": "小红书搜索的关键词列表，逗号分隔，仅在 xhs 模式下生效"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+【小红书图文卡片排版与视觉设计控制预设 (Vibe Presets)】
+
+1. 画幅比例与限制 (Canvas & Constraints):
+   - 必须强制使用 3:4 竖版比例。每页提示词末尾必须包含：`1080x1440px, strict 3:4 vertical portrait canvas, no square, no landscape, no crop, no extra border`.
+   - 负面词中必须包含：`no inconsistent margins, no different template, no random layout shift, no low-quality rendering`.
+
+2. 页面结构与版式节奏 (Layout Structure & Page Rhythm):
+   - 严禁每一页都使用相同的中心构图（如只在画面中央悬浮一个 3D 玻璃物体）。内页必须包含丰富的信息架构和排版版式：
+   - 【封面页 (Cover)】: 大标题占据左侧/上方，配以强视觉钩子的主题插图（如 Retro Movie Ticket/Cinema Screen），留出安全文字区。
+   - 【数据页 (Data Infographic)】: 采用双栏对比柱状图布局（Two-column vertical bar chart layout with thin borders），左侧代表国产片（红矮柱），右侧代表好莱坞（黑高柱），醒目的大数字对比。
+   - 【列表页/清单页 (Notion Card List)】: 采用三层横向卡片堆叠版式（Three-row horizontal card list layout），圆角白色卡片带细黑色描边，带有小巧的矢量图标（Film reel, director chair, phone）。
+   - 【对比页 (Comparison Table)】: 采用左右双栏对比表格（Comparison table layout with two columns divided by a thin vertical line），左边带红色警示符号，右边带深灰色对勾，逻辑严密。
+   - 【四宫格/对策页 (2x2 Grid Matrix)】: 采用 2x2 四宫格卡片矩阵布局（2x2 grid card layout），四个等宽白色圆角组件卡片，角标印有红色数字标号（01, 02, 03, 04）。
+   - 【封底/互动页 (CTA Cover)】: 居中放置暗红色书签符号（minimalist dark red bookmark icon），底部为带头像框和关注按钮的个人主页名片卡片（profile card widget at bottom）。
+
+3. 视觉色调与材质 (Color & Texture Preset):
+   - 整体风格统一为“高级白底杂志风 + Notion高级卡片风”。
+   - 配色使用：奶油白/米白色纸质背景 (Cream-white fine-textured paper background)，炭黑/墨黑色文字线框 (Ink black line frames)，点缀少量暗红色 (Dark wine red accent)。
+   - 材质采用：哑光纸张肌理 (matte paper texture)，极细结构线 (fine hairline grids)，极简矢量图标 (minimalist vector icons)。
+
+4. 字体与排版控制 (Typography & Text Placeholders):
+   - 为避免 AI 绘图模型直接渲染中文时产生笔画崩溃和字母乱码，生图提示词中必须要求“只绘制清晰的文字安全占位线框/段落横线/文本卡片底板，不要生成无意义的零散乱码英文字母”：`Use clean text container boxes, lorem ipsum mock paragraph lines, clear text-safe zones for post-typesetting. No random gibberish letters, no distorted text.`
